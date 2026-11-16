@@ -1,5 +1,7 @@
 # PowerShell Profile (Windows / PowerShell 7+)
 
+**ЦКП:** Восстанавливаемая настройка PowerShell для привычной работы в терминале Windows.
+
 Этот репозиторий содержит профиль PowerShell (`Microsoft.PowerShell_profile.ps1`) и связанные настройки для удобной работы в терминале.
 
 ---
