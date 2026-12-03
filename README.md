@@ -49,3 +49,12 @@ Unblock-File -Path $PROFILE
 Последний релиз PowerShell (GitHub Releases):
 - [PowerShell — Releases (Latest)](https://github.com/PowerShell/PowerShell/releases/latest)
 
+## Единая локальная копия
+
+Рабочая папка на ПК — `E:\dev\powershell-profile`. Прежняя папка
+`E:\dev\pwsh-dev-env` сохранена в `E:\dev\archive\pwsh-dev-env`.
+
+Основная ветка взята из `origin/main`. Для восстановления в рабочей копии
+доступны прежняя ветка `codex/recovery-docs-20261030` и перенесённая ветка
+`archive/pwsh-dev-env-recovery`. Архивная папка сохраняет исходную историю
+второй копии и локальные настройки.
